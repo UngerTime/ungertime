@@ -2,7 +2,7 @@
 from common import SANS, PLAIN, MONO, YSS as T, REDUCED, inline_svg, write
 
 # ---------------------------------------------------------------- hero
-SX, SY = 1010, 250  # the sun's centre
+SX, SY = 1010, 270  # the sun's centre
 
 
 def chip_row(chips, x, y):
@@ -20,7 +20,7 @@ def chip_row(chips, x, y):
 
 
 
-hero = f'''<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="480" viewBox="0 0 1280 480" role="img" aria-label="Brenton Unger. Sr. Manager, Architecture and Solutions, and founder of Yellow Sun Software, building Orbit with a team of AI agents.">
+hero = f'''<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="540" viewBox="0 0 1280 540" role="img" aria-label="Brenton Unger. Sr. Manager, Architecture and Solutions, and founder of Yellow Sun Software, building Orbit with a team of AI agents. AI-first by design, AI-native by default. 25+ years building enterprise software and the teams behind it, across Azure and AWS.">
 <defs>
   <radialGradient id="glow" cx=".5" cy=".5" r=".5">
     <stop offset="0" stop-color="{T["sun"]}" stop-opacity=".55"/>
@@ -31,7 +31,7 @@ hero = f'''<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="480" vie
     <stop offset="0" stop-color="{T["steel"]}" stop-opacity=".28"/>
     <stop offset=".6" stop-color="{T["steel"]}" stop-opacity="0"/>
   </linearGradient>
-  <clipPath id="card"><rect width="1280" height="480" rx="28"/></clipPath>
+  <clipPath id="card"><rect width="1280" height="540" rx="28"/></clipPath>
   <style>
     .spin{{transform-origin:{SX}px {SY}px;animation:spin 90s linear infinite}}
     @keyframes spin{{to{{transform:rotate(360deg)}}}}
@@ -41,6 +41,9 @@ hero = f'''<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="480" vie
     .name{{font:800 84px {SANS};fill:{T["on_surface"]};letter-spacing:-2px}}
     .sub{{font:500 23px {PLAIN};fill:{T["on_surface_variant"]}}}
     .sub .hi{{fill:{T["primary"]};font-weight:700}}
+    .sub .sun{{fill:{T["sun"]};font-weight:700}}
+    .sum{{font:500 18px {PLAIN};fill:{T["outline"]}}}
+    .sum tspan{{fill:{T["on_surface_variant"]};font-weight:700}}
     .chip{{font:600 15px {PLAIN};fill:{T["on_surface"]}}}
     .bar{{transform-box:fill-box;transform-origin:left;animation:bar 1.4s cubic-bezier(.2,.8,.2,1) both .3s}}
     @keyframes bar{{from{{transform:scaleX(0)}}}}
@@ -48,8 +51,8 @@ hero = f'''<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="480" vie
   </style>
 </defs>
 <g clip-path="url(#card)">
-  <rect width="1280" height="480" fill="{T["surface_lowest"]}"/>
-  <rect width="1280" height="480" fill="url(#wash)"/>
+  <rect width="1280" height="540" fill="{T["surface_lowest"]}"/>
+  <rect width="1280" height="540" fill="url(#wash)"/>
   <circle class="breathe" cx="{SX}" cy="{SY}" r="280" fill="url(#glow)"/>
 
   <g class="spin">{inline_svg("mark-on-dark.svg", SX - 140, SY - 140, height=280, prefix="sun")}</g>
@@ -59,10 +62,11 @@ hero = f'''<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="480" vie
   <text x="76" y="256" class="name">Brenton Unger</text>
   <rect class="bar" x="80" y="276" width="132" height="6" rx="3" fill="{T["sun"]}"/>
   <text x="80" y="330" class="sub">Building <tspan class="hi">Orbit</tspan> with a team of AI agents.</text>
-  <text x="80" y="362" class="sub">.NET at the core. Azure and AWS underneath.</text>
-  {chip_row([(".NET 10 · C# 14", T["primary"]), ("Azure + AWS", T["sun"]), ("Agentic patterns", T["success"]), ("MCP · OAuth for agents", T["error"])], 80, 404)}
+  <text x="80" y="362" class="sub">AI-first by design. <tspan class="sun">AI-native</tspan> by default.</text>
+  <text x="80" y="414" class="sum"><tspan>25+ years</tspan> building enterprise software and the teams behind it, across <tspan>Azure</tspan> and <tspan>AWS</tspan>.</text>
+  {chip_row([(".NET 10 · C# 14", T["primary"]), ("Azure + AWS", T["sun"]), ("Agentic patterns", T["success"]), ("MCP · OAuth for agents", T["error"])], 80, 452)}
 </g>
-<rect x=".5" y=".5" width="1279" height="479" rx="28" fill="none" stroke="{T["outline_variant"]}"/>
+<rect x=".5" y=".5" width="1279" height="539" rx="28" fill="none" stroke="{T["outline_variant"]}"/>
 </svg>
 '''
 write("hero.svg", hero)

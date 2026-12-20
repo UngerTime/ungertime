@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="480" viewBox="0 0 1280 480" role="img" aria-label="Brenton Unger. Sr. Manager, Architecture and Solutions, and founder of Yellow Sun Software, building Orbit with a team of AI agents.">
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="540" viewBox="0 0 1280 540" role="img" aria-label="Brenton Unger. Sr. Manager, Architecture and Solutions, and founder of Yellow Sun Software, building Orbit with a team of AI agents. AI-first by design, AI-native by default. 25+ years building enterprise software and the teams behind it, across Azure and AWS.">
 <defs>
   <radialGradient id="glow" cx=".5" cy=".5" r=".5">
     <stop offset="0" stop-color="#FFC425" stop-opacity=".55"/>
@@ -9,16 +9,19 @@
     <stop offset="0" stop-color="#205A8C" stop-opacity=".28"/>
     <stop offset=".6" stop-color="#205A8C" stop-opacity="0"/>
   </linearGradient>
-  <clipPath id="card"><rect width="1280" height="480" rx="28"/></clipPath>
+  <clipPath id="card"><rect width="1280" height="540" rx="28"/></clipPath>
   <style>
-    .spin{transform-origin:1010px 250px;animation:spin 90s linear infinite}
+    .spin{transform-origin:1010px 270px;animation:spin 90s linear infinite}
     @keyframes spin{to{transform:rotate(360deg)}}
-    .breathe{transform-origin:1010px 250px;animation:breathe 6s ease-in-out infinite}
+    .breathe{transform-origin:1010px 270px;animation:breathe 6s ease-in-out infinite}
     @keyframes breathe{50%{transform:scale(1.08);opacity:.8}}
     .label{font:600 15px 'IBM Plex Mono',ui-monospace,'Cascadia Code','SF Mono',Menlo,Consolas,monospace;fill:#FFC425;letter-spacing:3px}
     .name{font:800 84px 'Segoe UI Variable Display','Segoe UI',-apple-system,BlinkMacSystemFont,'Inter','Helvetica Neue',Arial,sans-serif;fill:#e6e8ee;letter-spacing:-2px}
     .sub{font:500 23px 'Figtree','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif;fill:#c6ccd7}
     .sub .hi{fill:#9ccaff;font-weight:700}
+    .sub .sun{fill:#FFC425;font-weight:700}
+    .sum{font:500 18px 'Figtree','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif;fill:#9096a1}
+    .sum tspan{fill:#c6ccd7;font-weight:700}
     .chip{font:600 15px 'Figtree','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif;fill:#e6e8ee}
     .bar{transform-box:fill-box;transform-origin:left;animation:bar 1.4s cubic-bezier(.2,.8,.2,1) both .3s}
     @keyframes bar{from{transform:scaleX(0)}}
@@ -26,11 +29,11 @@
   </style>
 </defs>
 <g clip-path="url(#card)">
-  <rect width="1280" height="480" fill="#0e1115"/>
-  <rect width="1280" height="480" fill="url(#wash)"/>
-  <circle class="breathe" cx="1010" cy="250" r="280" fill="url(#glow)"/>
+  <rect width="1280" height="540" fill="#0e1115"/>
+  <rect width="1280" height="540" fill="url(#wash)"/>
+  <circle class="breathe" cx="1010" cy="270" r="280" fill="url(#glow)"/>
 
-  <g class="spin"><svg x="870.0" y="110.0" width="280.0" height="280.0" viewBox="116.28 12.54 63.24 63.24" overflow="visible" >
+  <g class="spin"><svg x="870.0" y="130.0" width="280.0" height="280.0" viewBox="116.28 12.54 63.24 63.24" overflow="visible" >
 <g id="sun-layer_1" data-name="Layer 1">
 <path transform="matrix(1,0,0,-1,129.31446,46.144044)" d="M0 0C-.068 .65-.107 1.311-.107 1.981-.107 2.623-.075 3.254-.012 3.881-1.492 3.436-3.203 3.139-4.332 3.653-6.457 4.625-7.784 4.304-9.146 3.958-10.706 3.563-13.035 4.798-13.035 4.798-11.984 3.469-11.006 2.814-9.985 2.574-8.75 2.285-6.682 2.419-4.584 .934-2.846-.298-1.112-.241 0 0" fill="#FFD956"/>
 <path transform="matrix(1,0,0,-1,147.90039,25.469727)" d="M0 0C.643 0 1.274-.032 1.9-.095 1.455 1.383 1.158 3.095 1.673 4.223 2.644 6.348 2.323 7.676 1.978 9.041 1.582 10.599 2.816 12.927 2.816 12.927 1.489 11.878 .834 10.897 .594 9.876 .304 8.642 .439 6.572-1.047 4.476-2.279 2.738-2.223 1.004-1.98-.107-1.33-.038-.67 0 0 0" fill="#FFD956"/>
@@ -99,8 +102,9 @@
   <text x="76" y="256" class="name">Brenton Unger</text>
   <rect class="bar" x="80" y="276" width="132" height="6" rx="3" fill="#FFC425"/>
   <text x="80" y="330" class="sub">Building <tspan class="hi">Orbit</tspan> with a team of AI agents.</text>
-  <text x="80" y="362" class="sub">.NET at the core. Azure and AWS underneath.</text>
-  <g transform="translate(80,404)"><rect width="168" height="36" rx="8" fill="#23262a" stroke="#414750"/><circle cx="18" cy="18" r="5" fill="#9ccaff"/><text x="93" y="23.5" text-anchor="middle" class="chip">.NET 10 · C# 14</text></g><g transform="translate(260,404)"><rect width="135" height="36" rx="8" fill="#23262a" stroke="#414750"/><circle cx="18" cy="18" r="5" fill="#FFC425"/><text x="77" y="23.5" text-anchor="middle" class="chip">Azure + AWS</text></g><g transform="translate(408,404)"><rect width="177" height="36" rx="8" fill="#23262a" stroke="#414750"/><circle cx="18" cy="18" r="5" fill="#74d9b3"/><text x="97" y="23.5" text-anchor="middle" class="chip">Agentic patterns</text></g><g transform="translate(597,404)"><rect width="227" height="36" rx="8" fill="#23262a" stroke="#414750"/><circle cx="18" cy="18" r="5" fill="#ffb2b7"/><text x="122" y="23.5" text-anchor="middle" class="chip">MCP · OAuth for agents</text></g>
+  <text x="80" y="362" class="sub">AI-first by design. <tspan class="sun">AI-native</tspan> by default.</text>
+  <text x="80" y="414" class="sum"><tspan>25+ years</tspan> building enterprise software and the teams behind it, across <tspan>Azure</tspan> and <tspan>AWS</tspan>.</text>
+  <g transform="translate(80,452)"><rect width="168" height="36" rx="8" fill="#23262a" stroke="#414750"/><circle cx="18" cy="18" r="5" fill="#9ccaff"/><text x="93" y="23.5" text-anchor="middle" class="chip">.NET 10 · C# 14</text></g><g transform="translate(260,452)"><rect width="135" height="36" rx="8" fill="#23262a" stroke="#414750"/><circle cx="18" cy="18" r="5" fill="#FFC425"/><text x="77" y="23.5" text-anchor="middle" class="chip">Azure + AWS</text></g><g transform="translate(408,452)"><rect width="177" height="36" rx="8" fill="#23262a" stroke="#414750"/><circle cx="18" cy="18" r="5" fill="#74d9b3"/><text x="97" y="23.5" text-anchor="middle" class="chip">Agentic patterns</text></g><g transform="translate(597,452)"><rect width="227" height="36" rx="8" fill="#23262a" stroke="#414750"/><circle cx="18" cy="18" r="5" fill="#ffb2b7"/><text x="122" y="23.5" text-anchor="middle" class="chip">MCP · OAuth for agents</text></g>
 </g>
-<rect x=".5" y=".5" width="1279" height="479" rx="28" fill="none" stroke="#414750"/>
+<rect x=".5" y=".5" width="1279" height="539" rx="28" fill="none" stroke="#414750"/>
 </svg>
