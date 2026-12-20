@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="270" viewBox="0 0 1280 270" role="img" aria-label="Architect, Leader, AI Engineer, Founder">
+<defs><style>
+  .card{animation:rise .9s cubic-bezier(.2,.8,.2,1) both}
+  @keyframes rise{from{opacity:0;transform:translateY(14px)}}
+  .ct{font:800 30px 'Segoe UI Variable Display','Segoe UI',-apple-system,BlinkMacSystemFont,'Inter','Helvetica Neue',Arial,sans-serif;fill:#e6e8ee;letter-spacing:-.5px}
+  .cb{font:500 16.5px 'Figtree','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif;fill:#c6ccd7}
+  .cn{font:700 14px 'IBM Plex Mono',ui-monospace,'Cascadia Code','SF Mono',Menlo,Consolas,monospace;fill:#9096a1;letter-spacing:2px}
+  .shine{animation:shine 4.5s ease-in-out infinite}
+  @keyframes shine{0%{transform:translateX(0);opacity:0}15%{opacity:.85}60%,100%{transform:translateX(184px);opacity:0}}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style></defs>
+
+  <g transform="translate(10,10)"><g class="card" style="animation-delay:0.00s">
+    <rect width="306" height="250" rx="20" fill="#1d2024" stroke="#414750"/>
+    <rect x="26" y="0" width="254" height="3" rx="1.5" fill="#9ccaff"/>
+    <rect x="26" y="0" width="70" height="3" rx="1.5" fill="#fff" class="shine" style="animation-delay:0.0s"/>
+    <rect x="26" y="28" width="56" height="56" rx="16" fill="#9ccaff" fill-opacity=".12"/>
+    <g transform="translate(34,36)"><g stroke="#9ccaff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M20 4 L36 12 L20 20 L4 12Z"/><path d="M4 20 L20 28 L36 20"/><path d="M4 28 L20 36 L36 28"/></g></g>
+    <text x="280" y="52" text-anchor="end" class="cn">01</text>
+    <text x="26" y="130" class="ct">Architect</text>
+    <text x="26" y="168" class="cb">.NET 10 at the core.</text><text x="26" y="193" class="cb">Multi-cloud: Azure + AWS.</text><text x="26" y="218" class="cb">Systems that scale &amp; stay up.</text>
+  </g></g>
+  <g transform="translate(328,10)"><g class="card" style="animation-delay:0.12s">
+    <rect width="306" height="250" rx="20" fill="#1d2024" stroke="#414750"/>
+    <rect x="26" y="0" width="254" height="3" rx="1.5" fill="#74d9b3"/>
+    <rect x="26" y="0" width="70" height="3" rx="1.5" fill="#fff" class="shine" style="animation-delay:0.9s"/>
+    <rect x="26" y="28" width="56" height="56" rx="16" fill="#74d9b3" fill-opacity=".12"/>
+    <g transform="translate(34,36)"><g stroke="#74d9b3" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="20" cy="12" r="6"/><path d="M9 34c0-7 5-11 11-11s11 4 11 11"/><circle cx="6" cy="16" r="3.5"/><circle cx="34" cy="16" r="3.5"/></g></g>
+    <text x="280" y="52" text-anchor="end" class="cn">02</text>
+    <text x="26" y="130" class="ct">Leader</text>
+    <text x="26" y="168" class="cb">Sr. Manager, Architecture</text><text x="26" y="193" class="cb">&amp; Solutions. Teams trusted</text><text x="26" y="218" class="cb">to own what they build.</text>
+  </g></g>
+  <g transform="translate(646,10)"><g class="card" style="animation-delay:0.24s">
+    <rect width="306" height="250" rx="20" fill="#1d2024" stroke="#414750"/>
+    <rect x="26" y="0" width="254" height="3" rx="1.5" fill="#ffb2b7"/>
+    <rect x="26" y="0" width="70" height="3" rx="1.5" fill="#fff" class="shine" style="animation-delay:1.8s"/>
+    <rect x="26" y="28" width="56" height="56" rx="16" fill="#ffb2b7" fill-opacity=".12"/>
+    <g transform="translate(34,36)"><path stroke="#ffb2b7" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M20 2 C22 14 26 18 38 20 C26 22 22 26 20 38 C18 26 14 22 2 20 C14 18 18 14 20 2Z"/><circle cx="35" cy="5" r="2.6" fill="#ffb2b7"/></g>
+    <text x="280" y="52" text-anchor="end" class="cn">03</text>
+    <text x="26" y="130" class="ct">AI Engineer</text>
+    <text x="26" y="168" class="cb">Agentic patterns, MCP tools,</text><text x="26" y="193" class="cb">evals and guardrails.</text><text x="26" y="218" class="cb">People decide every fork.</text>
+  </g></g>
+  <g transform="translate(964,10)"><g class="card" style="animation-delay:0.36s">
+    <rect width="306" height="250" rx="20" fill="#1d2024" stroke="#414750"/>
+    <rect x="26" y="0" width="254" height="3" rx="1.5" fill="#FFC425"/>
+    <rect x="26" y="0" width="70" height="3" rx="1.5" fill="#fff" class="shine" style="animation-delay:2.7s"/>
+    <rect x="26" y="28" width="56" height="56" rx="16" fill="#FFC425" fill-opacity=".12"/>
+    <g transform="translate(34,36)"><path stroke="#FFC425" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M3 34 L15 22 L23 29 L37 9 M26 9 H37 V20"/></g>
+    <text x="280" y="52" text-anchor="end" class="cn">04</text>
+    <text x="26" y="130" class="ct">Founder</text>
+    <text x="26" y="168" class="cb">Yellow Sun Software.</text><text x="26" y="193" class="cb">Building Orbit, a CRM for</text><text x="26" y="218" class="cb">small businesses.</text>
+  </g></g>
+</svg>

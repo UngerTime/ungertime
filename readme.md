@@ -1,87 +1,22 @@
-```bash
- __    __  .__   __.   _______  _______ .______     .___________. __  .___  ___.  _______ TM
-|  |  |  | |  \ |  |  /  _____||   ____||   _  \    |           ||  | |   \/   | |   ____|
-|  |  |  | |   \|  | |  |  __  |  |__   |  |_)  |   `---|  |----`|  | |  \  /  | |  |__   
-|  |  |  | |  . `  | |  | |_ | |   __|  |      /        |  |     |  | |  |\/|  | |   __|  
-|  `--'  | |  |\   | |  |__| | |  |____ |  |\  \----.   |  |     |  | |  |  |  | |  |____ 
- \______/  |__| \__|  \______| |_______|| _| `._____|   |__|     |__| |__|  |__| |_______|
-                                                                                                                  
-```
+<img src="./assets/hero.svg" width="100%" alt="Brenton Unger. Sr. Manager, Architecture and Solutions, and founder of Yellow Sun Software, building Orbit with a team of AI agents." />
 
-# 👋 Hi there, I'm **Brenton Unger**
-### aka **UngerTime™**
+<p align="center">
+<a href="https://yellowsunsoftware.com"><img src="https://img.shields.io/badge/Yellow%20Sun%20Software-FFC425?style=for-the-badge&labelColor=15181c" alt="Yellow Sun Software" /></a>&nbsp;<a href="https://take-orbit.com"><img src="https://img.shields.io/badge/Building-Orbit-9ccaff?style=for-the-badge&labelColor=15181c" alt="Building Orbit" /></a>&nbsp;<img src="https://img.shields.io/badge/.NET-10-205A8C?style=for-the-badge&labelColor=15181c" alt=".NET 10" />&nbsp;<img src="https://img.shields.io/badge/Featured-Microsoft%20Build-c6ccd7?style=for-the-badge&labelColor=15181c" alt="Featured at Microsoft Build" />&nbsp;<a href="https://github.com/UngerTime"><img src="https://img.shields.io/github/followers/UngerTime?label=Follow&style=for-the-badge&logo=github&labelColor=15181c&color=FFC425" alt="Follow on GitHub" /></a>
+</p>
 
----
+> [!NOTE]
+> **25+ years** building enterprise software and the teams behind it. **Sr. Manager, Architecture and Solutions** by day, with **.NET** platforms across **Azure and AWS**. Founder of **Yellow Sun Software**, where I'm building **Orbit**, and building it with a team of AI agents.
 
-## 🚀 About Me
+<img src="./assets/roles.svg" width="100%" alt="Architect, Leader, AI Engineer, Founder" />
 
-I’m a **Principal Software Engineer, Senior Engineering Manager, and Technology Leader** with **25+ years of experience** designing, building, and leading enterprise software systems across cloud platforms, distributed architecture, and high-performing engineering teams. My current focus is **AI-driven engineering**: applying AI across the software development lifecycle to improve how teams design, build, test, and evolve enterprise systems.
+<br/>
 
-I currently work at **Mutual of Enumclaw**, where I lead Farm & Commercial technology initiatives with a strong focus on:
+<a href="https://take-orbit.com"><img src="./assets/orbit.svg" width="100%" alt="Now building Orbit at take-orbit.com: a .NET 10 API with Vue, Flutter, Ray AI, Postgres, Service Bus, SignalR, OpenIddict, an MCP server and Bicep on Azure." /></a>
 
-- **Azure-first modernization**
-- **Enterprise architecture**
-- **Engineering leadership**
-- **AI-driven engineering and software delivery**
+<br/>
 
-My work has been highlighted at **Microsoft Build**, and I’ve delivered scalable solutions across insurance, retail, healthcare, finance, energy, and media.
+<img src="./assets/toolbox.svg" width="100%" alt="Toolbox: C#, .NET 10, Azure, AWS, PostgreSQL, Docker, GitHub Actions, TypeScript, Vue 3, Flutter, Python, VS Code. AI and platform: MCP, Microsoft.Extensions.AI, Azure AI Foundry, Ollama, Claude Code, OpenIddict, SignalR, Service Bus, Bicep, OpenTelemetry." />
 
----
+<br/>
 
-## 🏗️ What I'm Currently Working On
-
-- Leading enterprise Farm & Commercial platforms at **Mutual of Enumclaw**
-- Driving modernization through **Azure cloud-native architecture**
-- Designing scalable **microservices and messaging ecosystems**
-- Applying **AI across the engineering lifecycle**, from discovery and design through implementation, testing, and delivery
-- Evolving **AI-enabled engineering practices** for enterprise teams
-- Mentoring teams and shaping long-term technology strategy
-
----
-
-## 🌱 I'm Currently Learning
-
-- **AI-driven software engineering** and AI-enabled development practices
-- Practical adoption of **AI in enterprise engineering**
-- Event-driven architecture and distributed systems at scale
-- Platform observability, cost optimization, and resilience patterns
-- Responsible AI adoption in enterprise environments
-- Modern system design and architectural evolution
-
----
-
-## 🧠 Technical Skills
-
-```csharp
-const brentonUnger = {
-  languages: ["C#", ".NET", "JavaScript", "TypeScript", "Python"],
-  cloud: {
-    primary: "Microsoft Azure",
-    services: [
-      "App Services",
-      "Service Bus",
-      "Key Vault",
-      "Azure Storage",
-      "Azure Batch",
-      "Microsoft Entra ID",
-      "Application Insights",
-      "Azure Kubernetes Service",
-      "Azure DevOps"
-    ]
-  },
-  architecture: [
-    "Microservices",
-    "Enterprise Messaging",
-    "Distributed Systems",
-    "Cloud-Native Platforms",
-    "Scalable Design Patterns"
-  ],
-  databases: ["SQL Server", "CosmosDB", "NoSQL"],
-  tools: ["Docker", "CI/CD", "GitHub Actions", "DevOps Automation"],
-  specialties: [
-    "Technical Leadership",
-    "Solution Architecture",
-    "AI-Driven Engineering",
-    "Enterprise Modernization"
-  ]
-};
+<img src="./assets/footer.svg" width="100%" alt="Output, not activity. Yellow Sun Software." />
